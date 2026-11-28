@@ -25,7 +25,9 @@
     {
       "binding": "DB",
       "database_name": "leaderboard",
-      "database_id": "878f0223-e06e-4ddc-8cc0-af6427c37e24"
+      // Bryce's account (brycebohling/cf-infra, brycebohling.tf). Brandon's
+      // old copy was 878f0223-e06e-4ddc-8cc0-af6427c37e24.
+      "database_id": "8c076308-5a06-40de-9660-e550b33c6e69"
     }
   ],
 
